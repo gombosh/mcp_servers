@@ -1,0 +1,17 @@
+[project]
+name = "mcp_servers"
+version = "0.1.0"
+description = "A collection of MCP servers."
+dependencies = [
+    "fastmcp",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
